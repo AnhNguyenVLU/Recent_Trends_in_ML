@@ -86,17 +86,3 @@ pip install networkx                # Lab 07 (graph viz)
 3. Nộp file `.ipynb` đã chạy với output, đặt tên `[HoTen]_LabX_Homework.ipynb`.
 4. Mỗi bài kèm markdown cell ngắn giải thích kết quả/quan sát.
 
-## Bẫy phổ biến với xu hướng mới
-
-| Bẫy | Cách tránh |
-|---|---|
-| Quên dùng ImageNet mean/std với pretrained model | Luôn `Normalize([0.485,...], [0.229,...])` |
-| Train ViT từ đầu trên dataset nhỏ | Dùng pretrained model (timm) |
-| SSL không augmentation đủ mạnh → contrastive learning thất bại | Phải có ColorJitter, RandomResizedCrop, blur |
-| Dùng CLIP zero-shot mà không thử nhiều prompts | Ensemble nhiều templates |
-| Diffusion sample 1 bước → ra noise | Phải lặp đủ T bước (DDPM) hoặc dùng DDIM |
-| LLM hallucinate vì không có context | Dùng RAG để grounding |
-| GNN quá nhiều layer → over-smoothing | Stick với 2-3 layer cho hầu hết bài |
-| XAI explanation tin tuyệt đối | Cross-check nhiều phương pháp |
-
-Chúc các em học tốt và bắt kịp xu hướng AI hiện đại.
